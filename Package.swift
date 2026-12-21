@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "BridgeMCP", targets: ["BridgeMCP"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", exact: "0.12.1"),
+        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", exact: "1.0.0"),
         .package(url: "https://github.com/hummingbird-project/hummingbird.git", exact: "2.20.0"),
     ],
     targets: [
